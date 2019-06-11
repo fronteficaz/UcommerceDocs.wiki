@@ -1,9 +1,3 @@
----
-title: Ucommer Documentação
----
-
-title: Ucoomerce Documentação
-
 # Ucommerce Documentação
 
 ## MENU
