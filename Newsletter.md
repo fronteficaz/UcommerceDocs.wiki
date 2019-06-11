@@ -16,7 +16,7 @@ Para o cultar um dos campos, bastar usar iserir uma array com o argumento defini
 
 ```php
 newsletter()->getNewsletterForm(array(
-	'showname' => false, // isso ocultara o campo nome 
+    'showname' => false, // isso ocultara o campo nome 
     'showemail' => true, // o valor default é true
     'nameLabel' => "Label do nome", // Isso você define o valor do campo Label nome do formulario, valor default é "Nome"
     'namePlaceholder' => "Placeholder do Nome", // Isso você define o valor da Placeholder do campo nome, valor default é "Insira seu nome"
