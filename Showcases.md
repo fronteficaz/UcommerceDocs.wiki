@@ -10,7 +10,7 @@ showcase() -> getShowcase();
 
 > **Futura atualização.**
 >
-> Em futura atualizações será colocado para ser permitido colocar uma array com os parametros de busca da showcase, indicando a posição de onde os serão exibitos.
+> Em futura atualizações será colocado para ser permitido colocar parametros de busca da showcase, indicando a posição de onde os serão exibitos.
 
 ### Exemplo:
 
