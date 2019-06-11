@@ -1,7 +1,3 @@
-# Ucommerce - Plugin - Settings
-
-## [< voltar para home](/UcommerceDocs)
-
 ## Pegar os itens de configurações
 
 | TIPO DE PARAMETROS                                           |                                VALORES |
@@ -118,5 +114,3 @@ getSettings("typo_de_configuração", "posição_do_campo");
     	string(7) "..."
 	*/
 ```
-
-## [< voltar para home](/UcommerceDocs)
