@@ -1,7 +1,3 @@
-# Ucommerce - Plugin - Banners
-
-## [< voltar para home](/UcommerceDocs)
-
 ## Implementar banner no template
 
 Para carregar os banners, será enviado uma array com os parâmetro desejados.
@@ -33,7 +29,3 @@ Para carregar os banners, será enviado uma array com os parâmetro desejados.
         </div>
     */
 ```
-
-
-
-## [< voltar para home](/UcommerceDocs)
